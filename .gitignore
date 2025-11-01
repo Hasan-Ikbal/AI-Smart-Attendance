@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Face dataset & attendance data (don’t push these)
+dataset/
+faces/
+attendance/
+face_model.yml
+trainer.yml
+labels.pkl
+*.yml
+*.pkl
+
+# System files
+Thumbs.db
+desktop.ini
